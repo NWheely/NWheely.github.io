@@ -1,91 +1,72 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Nathan Wheeler's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Nathan Wheeler
+Accounting student with a Data Science minor at BYU–Idaho. I work with Excel, SQL, Python, and R to turn data into clear answers.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="mailto:nate.wheely@gmail.com">nate.wheely@gmail.com</a>
+| <a href="https://www.linkedin.com/in/nathan-wheeler56/">LinkedIn</a>
+<!-- | <a href="resume.pdf">Download PDF</a> -->
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Studying Accounting with a Data Science minor at Brigham Young University–Idaho.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Financial and managerial accounting, data analysis in Excel, SQL databases, and programming in Python and R.
 
+### Interests
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Business analytics, data visualization, and using data to improve how teams operate.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected July 2029`
+__Brigham Young University–Idaho__, Rexburg, Idaho
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- B.S. in Accounting, Data Science minor
+- Relevant coursework: Financial Accounting, Managerial Accounting, Business Analytics, Microsoft Excel, SQL Databases, Python, Programming in R
 
 
+## Technical Skills
 
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
+- **Data & analysis:** Excel (formulas, data analysis, spreadsheets), SQL / MySQL
+- **Programming:** Python, R / RStudio
+- **Tools:** Git & GitHub, Quarto, Microsoft Word, Microsoft PowerPoint
 
 
+## Professional Experience
 
-## Publications
+__Trainer / Team Leader__, *Chick-fil-A*, Phoenix, Arizona
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+- Trained and certified 10+ employees across 12+ operational positions, emphasizing accuracy, procedures, and customer service.
+- Led high-volume operations while coordinating team responsibilities and maintaining service standards.
+- Handled cash transactions and customer orders with consistent attention to accuracy and detail.
+- Helped the team reach a goal of serving 175 vehicles in one hour while sustaining quality standards.
 
-### Journals
+__Specialty Sales Consultant__, *Target*, Phoenix, Arizona
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Advised customers in Electronics, Style, and Beauty by identifying needs and recommending products.
+- Maintained inventory accuracy and organized merchandise while supporting department operations.
+- Collaborated with team members to accomplish department goals and maintain an organized sales floor.
 
 
-## Occupation
+## Leadership Experience
 
-`1600`
-__Royal Mint__, London
+`October 2023 - September 2025`
+__Full-Time Missionary__, *The Church of Jesus Christ of Latter-day Saints*, Dallas, Texas
 
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
+- Led and coordinated a team of 36 missionaries responsible for contacting and following up with media referrals.
+- Tracked referral activity, response rates, and other performance metrics in spreadsheets to monitor results.
+- Trained team members on communication and referral follow-up processes.
+- Developed strong written, verbal, and interpersonal communication skills through daily interaction with diverse individuals.
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
